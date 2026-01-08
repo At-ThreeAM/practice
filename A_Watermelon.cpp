@@ -15,6 +15,9 @@ int main ()
     cout << "NO" << endl;
  }
 
+
+
+ int gg;
 // ojjj 
 
     return 0;
